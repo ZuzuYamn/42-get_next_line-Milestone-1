@@ -75,7 +75,6 @@ char	*get_next_line(int fd)
 	if (!stash)
 		return (NULL);
 	line = extract_line(stash);
-	stash = trim_stash(line);
+	stash = trim_stash(stash);
 	return (line);
 }
-
